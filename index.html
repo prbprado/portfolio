@@ -10,7 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://googleapis.com" />
   <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@400;500;600;700&family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 
 <script type="application/ld+json">
@@ -106,9 +106,9 @@
         <img src="assets/pp.png" alt="" />
       </a>
       <nav class="nav-links">
-        <a href="#sobre">SOBRE</a>
-        <a href="#cases">CASES</a>
-        <a href="mailto:prbprado@gmail.com" class="nav-cta">VAMOS CONVERSAR?<span>↗</span></a>
+        <a href="#cases">Cases</a>
+        <a href="#sobre">Sobre</a>
+        <a href="mailto:prbprado@gmail.com" class="nav-cta">Vamos conversar <span>↗</span></a>
       </nav>
     </div>
   </header>
@@ -116,139 +116,59 @@
   <!-- HERO SECTION -->
   <section class="hero">
     <div class="container hero-layout">
-      <div class="hero-portrait">
-        <img src="assets/pdfs/avatar.png" alt="Patricia Prado, professora universitária, pesquisadora em Psicolinguística Experimental na UFSC e estrategista de UX Design" />
-      </div>
+      <picture class="hero-portrait">
+        <source media="(max-width: 767px)" srcset="assets/home-hero-mobile.png" />
+        <img src="assets/home-hero.png" alt="Patricia Prado" />
+      </picture>
       <div class="hero-copy">
         <div class="hero-badges">
-          <span class="badge badge-blue">UX & PRODUCT STRATEGIST</span>
-          <span class="badge badge-coral">FACILITADORA & PESQUISADORA</span>
+          <span class="badge badge-blue">CONSULTORA EM DESIGN DE PRODUTO</span>
+          <span class="badge badge-coral">LIDERANÇA EM DESIGN</span>
+          <span class="badge badge-outline">PESQUISA, FACILITAÇÃO E MENTORIA</span>
         </div>
         <h1 class="hero-title">
-          <!-- O que o Google e as IAs indexam como identidade principal -->
-          Patricia Prado</br><span class="text-coral">Design, Inovação e Estratégia</span>
+          “Design dá <span class="text-coral">clareza</span> a decisões complexas.”
         </h1>
-        <!-- Sua frase de posicionamento com peso visual no layout -->
-        <p class="hero-tagline">Acredito que no Design como uma disciplina estratégica, capaz de trazer clareza à complexidade e orientar decisões, promovendo relações mais conscientes entre pessoas, tecnologia e serviços.
-
-</p>
-      </div>
-      <div class="profile-info">
-        <p>Atuo com design estratégico há mais de 20 anos e sou cofundadora da  <a href="https://ideativodesign.com.br" target="_blank" rel="noopener noreferrer">Ideativo Design</a>. Essa experiência empreendedora ampliou minha atuação para a gestão de negócios e a consultoria em diferentes setores. Também sou doutoranda em Psicolinguística Experimental na UFSC. Conecto pesquisa e docência no ensino superior à prática de projetos, à facilitação de treinamentos e à estratégia para organizações públicas e privadas.</p>
-        <ul class="languages" aria-label="Idiomas">
-          <li><span aria-hidden="true">🇧🇷</span> Nativo</li>
-          <li><span aria-hidden="true">🇪🇸</span> B2</li>
-          <li><span aria-hidden="true">🇺🇸</span> B2</li>
-        </ul>
+        <p class="hero-tagline">Mais de 20 anos de atuação em design e consultoria, em projetos de diferentes setores — da saúde e do setor público à tecnologia, logística e hotelaria.</p>
+        <p class="hero-location">FLORIPA/BRASIL <span aria-hidden="true">•</span> DISPONÍVEL PARA OPORTUNIDADES REMOTAS</p>
       </div>
     </div>
   </section>
 
   <!-- ALGUNS NÚMEROS -->
-  <section id="sobre" class="metrics-section">
+  <section class="metrics-section">
     <div class="container">
-      <div class="split-header">
-        <span class="eyebrow text-coral">ALGUNS NÚMEROS</span>
-        <h2 class="section-heading">
-          Ao longo dos projetos, transformei pesquisa e colaboração em entregas concretas em experiência — estes números mostram um pouco dessa trajetória.
-        </h2>
-      </div>
-
       <div class="metrics-grid">
         <div class="metric-item">
           <span class="metric-number">+60</span>
-          <span class="metric-label">PROJETOS ENTREGUES</span>
+          <span class="metric-label">Projetos entregues</span>
         </div>
         <div class="metric-item">
           <span class="metric-number">+120</span>
-          <span class="metric-label">CLIENTES ATENDIDOS</span>
+          <span class="metric-label">Clientes atendidos</span>
         </div>
         <div class="metric-item">
           <span class="metric-number">+650</span>
-          <span class="metric-label">PESSOAS TREINADAS</span>
+          <span class="metric-label">Pessoas treinadas</span>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- TREINAMENTOS -->
-  <section class="training-section">
-    <div class="container">
-      <div class="split-header">
-        <span class="eyebrow text-white">TREINAMENTOS</span>
-        <div>
-          <h2 class="section-heading text-white">
-            Desenvolvimento do capital humano com foco em inovação
-          </h2>
-          <p class="training-desc">
-            Também tenho experiência em conduzir treinamentos, compartilhar conhecimentos e facilitar a adoção de novas práticas. Ajudo equipes a compreender conceitos, aplicar métodos no dia a dia e ganhar autonomia para tomar decisões melhores.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAIXA DE FOTOS (TREINAMENTOS / WORKSHOPS) -->
-  <section class="photo-strip">
-    <img src="assets/fotos-treinamento.png" alt="Patricia Prado facilitando workshop de UX Research e Service Design para equipes corporativas e setor público" />
-  </section>
-
-  <!-- ATUAÇÃO -->
-  <section class="process-section">
-    <div class="container">
-      <div class="split-header">
-        <span class="eyebrow text-coral">ATUAÇÃO</span>
+      <div class="split-header cases-intro">
+        <span class="eyebrow text-coral">CASES DE MERCADO</span>
         <h2 class="section-heading">
-          Design que equilibra contexto, clareza e intencionalidade.
+          Ao longo dos projetos, <em>transformei pesquisa e colaboração em entregas concretas</em> — estes cases mostram um pouco dessa trajetória.
         </h2>
       </div>
-
-      <div class="process-grid">
-        <div class="process-card">
-          <span class="step-num">01</span>
-          <h3>Docência e Investigação Aplicada</h3>
-          <p>
-            Atuação em graduação, pós-graduação e MBA (SENAI, UNIVALI) com foco em metodologias criativas e inovadoras. Investigação acadêmica na UFSC voltada à Psicolinguística Experimental, ergonomia cognitiva e interação humano-IA.
-          </p>
-        </div>
-
-        <div class="process-card">
-          <span class="step-num">02</span>
-          <h3>Capacitação Corporativa e Setor Público</h3>
-          <p>
-            Desenho e facilitação de workshops, trilhas de aprendizagem e treinamentos executivos em UX Research, Service Design e automação inteligente de processos para equipes públicas e privadas.
-          </p>
-        </div>
-
-        <div class="process-card">
-          <span class="step-num">03</span>
-          <h3>Consultoria Estratégica de Alto Valor</h3>
-          <p>
-            Diagnóstico e arquitetura de soluções sistêmicas para problemas complexos, apoiando lideranças na tomada de decisão, definição de produtos e transformação de serviços. Atuando desde a ideação até o handoff.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="client-strip" aria-label="Organizações com as quais Patricia trabalhou">
-    <div class="container client-logos">
-      <img src="assets/empresas/unicef.png" alt="Projeto de UX Research e Product Design para UNICEF" class="client-logo" />
-      <img src="assets/empresas/siemens.png" alt="Projeto de UX Research e Product Design para Siemens Healthineers" class="client-logo" />
-      <img src="assets/empresas/intelipost.png" alt="Projeto de UX Research e Product Design para Grupo Intelipost" class="client-logo" />
-      <img src="assets/empresas/softplan.png" alt="Projeto de UX Research e Product Design para Softplan" class="client-logo" />
-      <img src="assets/empresas/sp.png" alt="Projeto de UX Research e Service Design para Secretaria da Saúde de São Paulo" class="client-logo" />
     </div>
   </section>
 
   <!-- CASES DE MERCADO -->
   <section id="cases" class="cases-section">
     <div class="container">
-      <span class="eyebrow text-coral">CASES DE MERCADO</span>
-
       <!-- CASE 1: UNICEF -->
       <article class="case-card case-dark">
         <div class="case-content">
+          <span class="case-tags-label">MINHA ATUAÇÃO</span>
           <div class="case-tags">
             <span class="tag">FACILITATION</span>
             <span class="tag">UX RESEARCH</span>
@@ -256,19 +176,22 @@
             <span class="tag">DESIGN MANAGEMENT</span>
           </div>
           <h3>Unicef</h3>
-          <p>
-            Escolhi este case pela complexidade de alinhar interesses entre gestores públicos, agentes de saúde e cidadãos em duas sprints remotas simultâneas. Foi uma experiência importante para desenvolver minha liderança e gestão de conflitos em um projeto ligado à UNICEF, uma organização de presença internacional.
-          </p>
+          <p>O desafio era compreender como agentes de saúde e gestores trabalhavam para criar uma solução que se encaixasse na rotina. <br class="case-result-break" /><span class="case-result"><strong>Resultados:</strong> Cobertura vacinal: 53% → 56%</span></p>
           <a href="case-unicef.html" class="case-link">Ver case completo <span>→</span></a>
         </div>
         <div class="case-image">
-          <img src="assets/case-unicef.png" alt="Projeto de UX Research e Product Design para UNICEF" />
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/home-case-unicef-mobile.png" />
+            <source media="(max-width: 1199px)" srcset="assets/home-case-unicef-tablet.png" />
+            <img src="assets/home-case-unicef-desktop.png" alt="Composição de telas do projeto de UX Research e Product Design para UNICEF" />
+          </picture>
         </div>
       </article>
 
       <!-- CASE 2: SIEMENS -->
       <article class="case-card case-light">
         <div class="case-content">
+          <span class="case-tags-label">MINHA ATUAÇÃO</span>
           <div class="case-tags">
             <span class="tag">PRODUCT STRATEGY</span>
             <span class="tag">UX RESEARCH</span>
@@ -276,19 +199,22 @@
             <span class="tag">DESIGN MANAGEMENT</span>
           </div>
           <h3>Siemens</h3>
-          <p>
-            Escolhi este case por reunir atuação internacional, modernização de um produto legado e alinhamento ao Design System global da Siemens. A complexidade de organizar muitas máquinas de hemodiálise e seus agendamentos evidencia minha experiência em produtos digitais complexos.
-          </p>
+          <p>Modernização de sistema aplicando o DS da Siemens Global. Os recursos trabalhados foram para simplificar o registro clínico e a gestão de agendas em hemodiálise no idioma espanhol. <br class="case-result-break" /><span class="case-result"><strong>Resultados:</strong> Agendamento mais ágil</span></p>
           <a href="case-siemens.html" class="case-link">Ver case completo <span>→</span></a>
         </div>
         <div class="case-image">
-          <img src="assets/case-siemens.png" alt="Projeto de UX Research e Product Design para Siemens Healthineers" />
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/home-case-siemens-mobile.png" />
+            <source media="(max-width: 1199px)" srcset="assets/home-case-siemens-tablet.png" />
+            <img src="assets/home-case-siemens-desktop.png" alt="Composição de telas do projeto de UX Research e Product Design para Siemens Healthineers" />
+          </picture>
         </div>
       </article>
 
       <!-- CASE 3: INTELIPOST -->
       <article class="case-card case-dark">
         <div class="case-content">
+          <span class="case-tags-label">MINHA ATUAÇÃO</span>
           <div class="case-tags">
             <span class="tag">PRODUCT STRATEGY</span>
             <span class="tag">UX RESEARCH</span>
@@ -296,19 +222,22 @@
             <span class="tag">DESIGN MANAGEMENT</span>
           </div>
           <h3>Intelipost</h3>
-          <p>
-            Escolhi este case por mostrar como trabalhei para equilibrar compliance e validação de elegibilidade com uma jornada de cadastro viável para o motorista. O projeto também explorou o uso de IA — OCR, biometria e reconhecimento facial — para apoiar a análise de documentos e a verificação de identidade.
-          </p>
+          <p>O desafio estava em equilibrar compliance e validação de elegibilidade com uma jornada de cadastro viável para motoristas. O projeto também explorou o uso de IA — OCR, biometria e reconhecimento facial — para apoiar a análise de documentos e a verificação de identidade. <br class="case-result-break" /><span class="case-result"><strong>Resultados:</strong> Maior retenção de cadastros</span></p>
           <a href="case-agileflex-intelipost.html" class="case-link">Ver case completo <span>→</span></a>
         </div>
         <div class="case-image">
-          <img src="assets/case-intelipost.png" alt="Projeto de UX Research e Product Design para Grupo Intelipost" />
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/home-case-intelipost-mobile.png" />
+            <source media="(max-width: 1199px)" srcset="assets/home-case-intelipost-tablet.png" />
+            <img src="assets/home-case-intelipost-desktop.png" alt="Composição de telas do projeto de UX Research e Product Design para Grupo Intelipost" />
+          </picture>
         </div>
       </article>
 
       <!-- CASE 4: DESBRAVADOR -->
-      <article class="case-card case-light">
+      <a href="case-desbravador.html" class="case-card case-light case-card-link" aria-label="Ver case completo de Desbravador">
         <div class="case-content">
+          <span class="case-tags-label">MINHA ATUAÇÃO</span>
           <div class="case-tags">
             <span class="tag">PRODUCT STRATEGY</span>
             <span class="tag">UX RESEARCH</span>
@@ -316,54 +245,111 @@
             <span class="tag">DESIGN MANAGEMENT</span>
           </div>
           <h3>Desbravador</h3>
-          <p>
-            Escolhi este case pela complexidade de modernizar um sistema de gestão hoteleira com regras de negócio robustas. O projeto exigiu planejar a transição da experiência para reduzir a resistência dos usuários e apoiar a adoção do novo sistema.
-          </p>
-          <a href="case-desbravador.html" class="case-link">Ver case completo <span>→</span></a>
+          <p>A complexidade estava em modernizar um sistema de gestão hoteleira com regras de negócio robustas. O projeto exigiu planejar a transição da experiência para reduzir a resistência dos usuários e apoiar a adoção do novo sistema. <br class="case-result-break" /><span class="case-result"><strong>Resultados:</strong> Adoção na pauta da alta gestão</span></p>
+          <span class="case-link">Ver case completo <span aria-hidden="true">→</span></span>
         </div>
         <div class="case-image">
-          <img src="assets/case-desbravador.png" alt="Projeto de UX Research e Product Design para Desbravador" />
+          <picture>
+            <source media="(max-width: 767px)" srcset="assets/home-case-desbravador-mobile.png" />
+            <source media="(max-width: 1199px)" srcset="assets/home-case-desbravador-tablet.png" />
+            <img src="assets/home-case-desbravador-desktop.png" alt="Composição de telas do projeto de UX Research e Product Design para Desbravador" />
+          </picture>
         </div>
-      </article>
+      </a>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="faq-section" aria-label="Perguntas Frequentes">
+  <!-- ATUAÇÃO -->
+  <section class="process-section">
     <div class="container">
-      <span class="eyebrow text-coral">FAQ</span>
-      <h2 class="section-heading">Perguntas Frequentes</h2>
-
-      <div class="faq-list">
-        <details>
-          <summary>Qual é a formação acadêmica e atuação docente de Patricia Prado?</summary>
-          <p>Patricia Prado é doutoranda em Psicolinguística Experimental pela UFSC, Mestre em Design pela UDESC e possui mais de 20 anos de experiência em UX Design. Atua como docente no ensino superior (graduação, pós-graduação e MBA em instituições como SENAI e UNIVALI), conectando pesquisa científica, cognição e prática de projeto.</p>
-        </details>
-
-        <details>
-          <summary>Quais tipos de treinamentos e consultorias Patricia Prado conduz?</summary>
-          <p>Como cofundadora da Ideativo Design, conduz workshops executivos, capacitações para o setor público e privado (Ideativo Academy e Gov) e consultoria estratégica em UX Research, Service Design, arquitetura de produtos digitais e workflows com Inteligência Artificial.</p>
-        </details>
-
-        <details>
-          <summary>Patricia Prado atua em projetos e aulas fora de Florianópolis?</summary>
-          <p>Sim. Baseada em Florianópolis (SC), atua presencialmente e remotamente em todo o Brasil e em contextos internacionais, com proficiência profissional em Português (nativo), Inglês e Espanhol.</p>
-        </details>
+      <div class="split-header">
+        <span class="eyebrow text-coral">ATUAÇÃO</span>
+        <h2 class="section-heading">Design que <em>equilibra</em> contexto, clareza e intencionalidade.</h2>
       </div>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <span class="process-label">PESQUISA · PRODUCT DISCOVERY</span>
+          <h3>Conecto evidências para orientar decisões de produto.</h3>
+          <p>Combino UX Research e o rigor acadêmico para conectar evidências, negócio e operação — e transformar achados em decisões de produto.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-label">CONSULTORIA · VISÃO ESTRATÉGICA DE NEGÓCIO</span>
+          <h3>Estratégia de negócio que orienta decisões de produto.</h3>
+          <p>Como gestora de empresa, conecto pessoas, tecnologia e capacidade de entrega para orientar decisões de produto alinhadas à realidade de cada negócio.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-label">PRODUCT DESIGN · HANDOFF</span>
+          <h3>Da estratégia à entrega, com clareza sobre o valor esperado.</h3>
+          <p>Conecto pesquisa e estratégia a fluxos, protótipos e métricas, identificando onde a IA pode gerar valor para o produto e o negócio.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAIXA DE FOTOS (TREINAMENTOS / WORKSHOPS) -->
+  <section class="photo-strip">
+    <picture>
+      <source media="(max-width: 767px)" srcset="assets/home-workshops-mobile.png" />
+      <source media="(max-width: 1199px)" srcset="assets/home-workshops-tablet.png" />
+      <img src="assets/home-workshops-strip.png" alt="Patricia Prado facilitando workshops de design e pesquisa com equipes" />
+    </picture>
+  </section>
+
+  <!-- TREINAMENTOS -->
+  <section class="training-section">
+    <div class="container">
+      <div class="split-header">
+        <span class="eyebrow text-white">TREINAMENTOS E WORKSHOPS</span>
+        <div>
+          <h2 class="section-heading text-white">Equipes que ganham <em>autonomia</em>.</h2>
+          <p class="training-desc">Planejo e aplico workshops, trilhas de aprendizagem e treinamentos executivos em UX Research, Service Design e automação inteligente de processos para equipes do setor público e privado. Também tenho experiência em conduzir a adoção de novas práticas. Ajudo equipes a compreender conceitos, aplicar métodos no dia a dia e ganhar autonomia para tomar decisões melhores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="profile-section">
+    <div class="container profile-layout">
+      <img class="profile-photo" src="assets/home-profile.png" alt="Retrato de Patricia Prado" />
+      <div class="profile-copy">
+        <h2 class="profile-title"><em>Prática</em> de projeto, <em>rigor</em> de pesquisa.</h2>
+        <p>Acredito no design como disciplina estratégica: ele traz clareza à complexidade e ajuda pessoas a decidirem melhor. Por isso conecto projetos, pesquisa acadêmica e docência.</p>
+        <dl class="profile-details">
+          <div><dt>Formação</dt><dd>Doutoranda em Psicolinguística Experimental (UFSC) · Mestre em Design (UDESC)</dd></div>
+          <div><dt>Negócio</dt><dd>Cofundadora da <a href="https://ideativodesign.com.br" target="_blank" rel="noopener noreferrer">Ideativo Design</a></dd></div>
+          <div><dt>Docência</dt><dd>Graduação, pós e MBA (SENAI, UNIVALI)</dd></div>
+          <div><dt>Idiomas</dt><dd>Português (nativo) · Inglês/B2 · Espanhol/B2</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="client-strip" aria-label="Organizações com as quais Patricia trabalhou">
+    <div class="container client-logos">
+      <img src="assets/empresas/unicef.png" alt="UNICEF" class="client-logo" />
+      <img src="assets/empresas/siemens.png" alt="Siemens Healthineers" class="client-logo" />
+      <img src="assets/empresas/intelipost.png" alt="Grupo Intelipost" class="client-logo" />
+      <img src="assets/empresas/softplan.png" alt="Softplan" class="client-logo" />
+      <img src="assets/empresas/sp.png" alt="Secretaria da Saúde de São Paulo" class="client-logo" />
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer id="contato" class="footer">
     <div class="container footer-grid">
-      <div>
-        <span class="eyebrow text-coral">OPORTUNIDADES</span>
-        <h2 class="footer-title">Vamos trabalhar<br />juntos?</h2>
+      <span class="eyebrow text-coral footer-eyebrow">CONTATO</span>
+      <div class="footer-main">
+        <h2 class="footer-title">Tem um problema<br />complexo?<br /><em>Vamos desenhar juntos.</em></h2>
+        <p class="footer-description">Disponível para projetos remotos como prestadora de serviço, no Brasil e no exterior.</p>
       </div>
       <div class="footer-links">
+        <a class="footer-cv-button" href="assets/CV-PT-Patricia.pdf" download>Baixar CV (PDF)</a>
         <a href="mailto:prbprado@gmail.com">prbprado@gmail.com</a>
-        <a href="https://www.linkedin.com/in/prbprado/" target="_blank" rel="noopener">Linkedin</a>
-        <a href="https://lattes.cnpq.br/8315443558353603" target="_blank" rel="noopener">Currículo Lattes</a>
+        <a href="https://www.linkedin.com/in/prbprado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://lattes.cnpq.br/8315443558353603" target="_blank" rel="noopener noreferrer">Lattes</a>
+        <span class="footer-link">Conteúdo</span>
       </div>
     </div>
   </footer>
