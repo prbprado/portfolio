@@ -7,11 +7,15 @@
   <meta name="description" content="Patricia Prado: Doutoranda em Psicolinguística Experimental (UFSC), Mestre em Design (UDESC) e cofundadora da Ideativo. +20 anos em UX Design, docência no ensino superior, pesquisa e facilitação estratégica em Florianópolis e todo o Brasil.">
   <meta name="keywords" content="Patricia Prado, UX Design, UX strategist, Professora Universitária Design, Psicolinguística Experimental, Pesquisa em UX, Ideativo Design, Facilitação Estratégica, Florianópolis">
   <link rel="canonical" href="https://prbprado.github.io/portfolio/">
+  <link rel="alternate" hreflang="en" href="https://prbprado.github.io/portfolio/en/">
+  <link rel="alternate" hreflang="pt-BR" href="https://prbprado.github.io/portfolio/">
+  <link rel="alternate" hreflang="es" href="https://prbprado.github.io/portfolio/es/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://googleapis.com" />
   <link rel="preconnect" href="https://gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@400;500;600;700&family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <script src="navigation.js" defer></script>
 
 <script type="application/ld+json">
 {
@@ -105,11 +109,21 @@
       <a href="#" class="logo" aria-label="Patricia Prado - inicio">
         <img src="assets/pp.png" alt="" />
       </a>
-      <nav class="nav-links">
+      <nav id="site-navigation" class="nav-links">
         <a href="#cases">Cases</a>
         <a href="#sobre">Sobre</a>
         <a href="mailto:prbprado@gmail.com" class="nav-cta">Vamos conversar <span>↗</span></a>
       </nav>
+      <nav class="language-menu" aria-label="Idiomas">
+        <a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-current="page" class="active">PT</a>
+        <a href="es/" lang="es" hreflang="es">ES</a>
+        <a href="en/" lang="en" hreflang="en">EN</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Menu de navegação" aria-controls="site-navigation" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
@@ -345,8 +359,8 @@
         <p class="footer-description">Disponível para projetos remotos como prestadora de serviço, no Brasil e no exterior.</p>
       </div>
       <div class="footer-links">
-        <a class="footer-cv-button" href="assets/CV-PT-Patricia.pdf" download>Baixar CV (PDF)</a>
-        <a href="mailto:prbprado@gmail.com">prbprado@gmail.com</a>
+        <a class="footer-contact-button" href="mailto:prbprado@gmail.com">Entrar em contato</a>
+        <a href="assets/CV-PT-Patricia.pdf" download>Baixar CV (PDF)</a>
         <a href="https://www.linkedin.com/in/prbprado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://lattes.cnpq.br/8315443558353603" target="_blank" rel="noopener noreferrer">Lattes</a>
         <span class="footer-link">Conteúdo</span>

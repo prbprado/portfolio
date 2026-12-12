@@ -16,6 +16,8 @@ Patricia Prado es estratega de UX Design, profesora universitaria e investigador
 
 ## Links
 - Portfolio: https://prbprado.github.io/portfolio/
+- English portfolio: https://prbprado.github.io/portfolio/en/
+- Portafolio en español: https://prbprado.github.io/portfolio/es/
 - LinkedIn: https://www.linkedin.com/in/prbprado/
 - Currículo Lattes: https://lattes.cnpq.br/8315443558353603
 

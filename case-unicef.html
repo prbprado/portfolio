@@ -4,21 +4,36 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Unicef | Patricia Prado</title>
+  <link rel="canonical" href="https://prbprado.github.io/portfolio/case-unicef.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://prbprado.github.io/portfolio/case-unicef.html">
+  <link rel="alternate" hreflang="en" href="https://prbprado.github.io/portfolio/en/case-unicef.html">
+  <link rel="alternate" hreflang="es" href="https://prbprado.github.io/portfolio/es/case-unicef.html">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <script src="navigation.js" defer></script>
 </head>
 <body class="pdf-case-body">
   <header class="navbar pdf-navbar">
     <div class="container nav-container">
       <a href="index.html" class="logo">PP.</a>
-      <nav class="nav-links">
+      <nav id="site-navigation" class="nav-links">
         <a href="index.html#sobre">SOBRE</a>
         <a href="index.html#cases">CASES</a>
         <a href="mailto:prbprado@gmail.com" class="nav-cta">VAMOS CONVERSAR <span>↗</span></a>
       </nav>
+      <nav class="language-menu" aria-label="Idiomas">
+        <a href="case-unicef.html" lang="pt-BR" hreflang="pt-BR" aria-current="page" class="active">PT</a>
+        <a href="es/case-unicef.html" lang="es" hreflang="es">ES</a>
+        <a href="en/case-unicef.html" lang="en" hreflang="en">EN</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Menu de navegação" aria-controls="site-navigation" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
@@ -104,7 +119,7 @@
         </div>
         <div class="pdf-feature">
           <div class="pdf-feature-copy"><span>03</span><h3>Alertas de casos urgentes</h3><p>Destacam atrasos e situações prioritárias para apoiar o acompanhamento pelas equipes.</p></div>
-          <img src="assets/unicef-assets/image-1.jpeg" alt="Central de alertas de casos urgentes" />
+          <img src="assets/unicef-assets/image-1.png" alt="Central de alertas de casos urgentes" />
         </div>
       </div>
     </section>
@@ -132,13 +147,17 @@
 
   <footer id="contato" class="footer">
     <div class="container footer-grid">
-      <div>
-        <span class="eyebrow text-coral">OPORTUNIDADES</span>
-        <h2 class="footer-title">Vamos trabalhar<br />juntos?</h2>
+      <span class="eyebrow text-coral footer-eyebrow">CONTATO</span>
+      <div class="footer-main">
+        <h2 class="footer-title">Tem um problema<br />complexo?<br /><em>Vamos desenhar juntos.</em></h2>
+        <p class="footer-description">Disponível para projetos remotos como prestadora de serviço, no Brasil e no exterior.</p>
       </div>
       <div class="footer-links">
-        <a href="mailto:prbprado@gmail.com">prbprado@gmail.com</a>
-        <a href="https://www.linkedin.com/in/prbprado/" target="_blank" rel="noopener">Linkedin</a>
+        <a class="footer-contact-button" href="mailto:prbprado@gmail.com">Entrar em contato</a>
+        <a href="assets/CV-PT-Patricia.pdf" download>Baixar CV (PDF)</a>
+        <a href="https://www.linkedin.com/in/prbprado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://lattes.cnpq.br/8315443558353603" target="_blank" rel="noopener noreferrer">Lattes</a>
+        <span class="footer-link">Conteúdo</span>
       </div>
     </div>
   </footer>
