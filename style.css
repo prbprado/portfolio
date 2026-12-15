@@ -2944,7 +2944,6 @@ body.pdf-case-body .pdf-feature img[src$="agendamento.png"] {
   .home-page .footer-grid,
   .pdf-case-body .footer-grid {
     display: grid;
-    width: 100%;
     max-width: 1620px;
     grid-template-columns: minmax(0, 255px) minmax(0, 854px) minmax(0, 488px);
     align-items: start;
